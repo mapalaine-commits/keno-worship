@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { deckFileName, publishDeckToGithub } from "./publishDeck.ts";
+import { deckFileName, publishDeckToDropbox, publishDeckToGithub } from "./publishDeck.ts";
 
 test("deck file names stay safe and distinct", () => {
   const name = deckFileName("Keno service - December 13 2026 Advent Joy.pptx", new Date("2026-12-14T18:00:00.000Z"));
@@ -36,4 +36,21 @@ test("publishing a deck commits it on main without touching the first version", 
   assert.equal(tree.tree[0].path, result.path);
   const commit = JSON.parse(calls.find((call) => call.url.endsWith("/git/commits") && call.method === "POST")?.body ?? "{}");
   assert.deepEqual(commit.parents, ["parent-sha"]);
+});
+
+test("a Dropbox copy is uploaded into the Keno Worship folder", async () => {
+  let arg = "";
+  const request = async (_url: string, init: RequestInit) => {
+    arg = new Headers(init.headers).get("Dropbox-API-Arg") ?? "";
+    return new Response(JSON.stringify({ name: "deck.pptx", path_display: "/Keno Worship/deck.pptx" }), { status: 200 });
+  };
+  const result = await publishDeckToDropbox({
+    bytes: new Uint8Array([1, 2, 3]),
+    originalName: "Keno service - December 13 2026 Advent Joy.pptx",
+    token: "token",
+    now: new Date("2026-12-14T18:00:00.000Z"),
+    request,
+  });
+  assert.equal(result.path, "/Keno Worship/deck.pptx");
+  assert.match(arg, /\/Keno Worship\/2026-12-14 18-00-00 Keno service - December 13 2026 Advent Joy.pptx/);
 });

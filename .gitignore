@@ -4,6 +4,7 @@ release/
 *.log
 .DS_Store
 public/github-token.txt
+public/dropbox-token.txt
 cmdtools.zip
 android/app/build/
 android/build/

@@ -3,7 +3,7 @@ import { player } from "../audio/live.ts";
 import { renderSongAudio } from "../audio/render.ts";
 import { applySettings, parseMidi, writeMidi } from "../engine/midi.ts";
 import { defaultSettings, instrumentAtTick, type SongSettings } from "../engine/settings.ts";
-import { loadGithubToken, publishDeckToGithub, rememberGithubToken } from "../export/publishDeck.ts";
+import { loadDropboxToken, loadGithubToken, publishDeckToDropbox, publishDeckToGithub, rememberDropboxToken, rememberGithubToken } from "../export/publishDeck.ts";
 import { buildServicePptx, playThroughLine } from "../export/pptx.ts";
 import { GM_NAMES } from "../soundfont/gm.ts";
 import { addRecordings, addSoundFont, allBanks, asset, instrumentChoices, type InstrumentChoice } from "../soundfont/library.ts";
@@ -79,6 +79,7 @@ function Operator() {
   const [added, setAdded] = useState<InstrumentChoice[]>([]);
   const [error, setError] = useState("");
   const [tokenPrompt, setTokenPrompt] = useState("");
+  const [dropboxPrompt, setDropboxPrompt] = useState("");
   const midiCache = useMemo(() => new Map<string, Uint8Array>(), []);
 
   useEffect(() => {
@@ -245,8 +246,20 @@ function Operator() {
         if (!token) throw new Error("A GitHub token is needed before the deck can be committed.");
         if (tokenPrompt.trim()) rememberGithubToken(tokenPrompt);
         const published = await publishDeckToGithub({ bytes, originalName: service.pptxName, token });
+        let dropboxNote = "";
+        try {
+          const dropboxToken = dropboxPrompt.trim() || (await loadDropboxToken());
+          if (dropboxToken) {
+            if (dropboxPrompt.trim()) rememberDropboxToken(dropboxPrompt);
+            const copied = await publishDeckToDropbox({ bytes, originalName: service.pptxName, token: dropboxToken });
+            dropboxNote = ` Dropbox copy: ${copied.path}.`;
+          }
+        } catch (dropboxError) {
+          const message = dropboxError instanceof Error ? dropboxError.message : "Dropbox copy failed.";
+          dropboxNote = ` Dropbox copy failed: ${message}`;
+        }
         setError("");
-        setStatus(`Saved ${devicePath}. Committed the next deck version: ${published.url}`);
+        setStatus(`Saved ${devicePath}. Committed the next deck version: ${published.url}.${dropboxNote}`);
       } catch (caught) {
         const message = caught instanceof Error ? caught.message : "The deck was not committed.";
         if (window.keno?.commitLocal) {
