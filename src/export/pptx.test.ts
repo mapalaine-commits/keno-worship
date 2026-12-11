@@ -9,7 +9,7 @@ test("music keeps playing on the blank slide and stops on the click after it", (
   assert.equal(musicSlideCount(song), 10);
 });
 
-test("music starts when the first lyrics slide appears", async () => {
+test("the click that starts the music stays on the first lyrics slide", async () => {
   const service = {
     id: "demo",
     church: "Keno Christian Church",
@@ -25,7 +25,7 @@ test("music starts when the first lyrics slide appears", async () => {
   const pptx = await buildServicePptx(service, new Map(), new Map([["song", new Uint8Array([1, 2, 3])]]), new Map());
   const zip = await JSZip.loadAsync(pptx);
   const firstLyrics = await zip.file("ppt/slides/slide2.xml")!.async("string");
-  assert.match(firstLyrics, /nodeType="withEffect"/);
-  assert.doesNotMatch(firstLyrics, /nodeType="clickEffect"/);
-  assert.match(firstLyrics, /<p:cTn id="3" fill="hold"><p:stCondLst><p:cond delay="0"\/>/);
+  assert.match(firstLyrics, /nodeType="clickEffect" grpId="0"/);
+  assert.match(firstLyrics, /<p:bldLst><p:bldP spid="400" grpId="0"\/><\/p:bldLst>/);
+  assert.match(firstLyrics, /<p:cTn id="3" fill="hold"><p:stCondLst><p:cond delay="indefinite"\/>/);
 });

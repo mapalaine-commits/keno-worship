@@ -22,8 +22,9 @@ The projector button opens a second window. Drag that window onto the projector.
 Advance the welcome and announcement slides by hand. On a song:
 
 - The title slide does not start music.
-- Advance to the first screen of words. The music starts on that slide.
-- Keep advancing the words by hand while the music plays.
+- Advance to the first screen of words. The music has not started.
+- The next click starts the music and leaves that screen up.
+- The following click advances the words. Keep advancing by hand while the music plays.
 - The music keeps playing through the blank slide after the song.
 - The click that leaves that blank slide finishes the music.
 
