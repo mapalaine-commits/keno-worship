@@ -1,0 +1,18 @@
+{
+  "banks": [
+    {
+      "id": "fluid",
+      "file": "FluidR3_GM.sf2",
+      "bankOffset": 0,
+      "label": "FluidR3 GM",
+      "group": "Large soundfonts"
+    },
+    {
+      "id": "tim",
+      "file": "TimGM6mb.sf2",
+      "bankOffset": 1,
+      "label": "TimGM6mb",
+      "group": "Small soundfonts"
+    }
+  ]
+}

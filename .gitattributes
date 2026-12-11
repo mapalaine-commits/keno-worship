@@ -1,0 +1,2 @@
+public/instruments/*.sf2 filter=lfs diff=lfs merge=lfs -text
+public/instruments/*.sf3 filter=lfs diff=lfs merge=lfs -text

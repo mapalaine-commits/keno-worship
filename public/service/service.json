@@ -1,0 +1,699 @@
+{
+  "id": "2026-12-13-advent-joy",
+  "church": "Keno Christian Church",
+  "title": "December 13, 2026 \u2014 Advent Joy",
+  "pptxName": "Keno service - December 13 2026 Advent Joy.pptx",
+  "slides": [
+    {
+      "number": 1,
+      "image": "slides/001.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 2,
+      "image": "slides/002.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 3,
+      "image": "slides/003.jpg",
+      "cue": "Song title. Advance by hand. The music has not started.",
+      "detail": "Title, bar 1, beat 1",
+      "songId": "joyful"
+    },
+    {
+      "number": 4,
+      "image": "slides/004.jpg",
+      "cue": "First words. Advance by hand. The next click starts the music.",
+      "detail": "Verse 1, bar 5, beat 1",
+      "songId": "joyful"
+    },
+    {
+      "number": 5,
+      "image": "slides/005.jpg",
+      "cue": "This click starts the music. Keep advancing the words by hand.",
+      "detail": "Verse 1, bar 13, beat 1",
+      "songId": "joyful"
+    },
+    {
+      "number": 6,
+      "image": "slides/006.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 2, bar 21, beat 1",
+      "songId": "joyful"
+    },
+    {
+      "number": 7,
+      "image": "slides/007.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 2, bar 29, beat 1",
+      "songId": "joyful"
+    },
+    {
+      "number": 8,
+      "image": "slides/008.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 37, beat 1",
+      "songId": "joyful"
+    },
+    {
+      "number": 9,
+      "image": "slides/009.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 45, beat 1",
+      "songId": "joyful"
+    },
+    {
+      "number": 10,
+      "image": "slides/010.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 4, bar 53, beat 1",
+      "songId": "joyful"
+    },
+    {
+      "number": 11,
+      "image": "slides/011.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 4, bar 61, beat 1",
+      "songId": "joyful"
+    },
+    {
+      "number": 12,
+      "image": "slides/012.jpg",
+      "cue": "This blank slide finishes the music. Then advance by hand to the next part.",
+      "detail": "",
+      "songId": "joyful"
+    },
+    {
+      "number": 13,
+      "image": "slides/013.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 14,
+      "image": "slides/014.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 15,
+      "image": "slides/015.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 16,
+      "image": "slides/016.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 17,
+      "image": "slides/017.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 18,
+      "image": "slides/018.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 19,
+      "image": "slides/019.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 20,
+      "image": "slides/020.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 21,
+      "image": "slides/021.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 22,
+      "image": "slides/022.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 23,
+      "image": "slides/023.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 24,
+      "image": "slides/024.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 25,
+      "image": "slides/025.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 26,
+      "image": "slides/026.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 27,
+      "image": "slides/027.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 28,
+      "image": "slides/028.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 29,
+      "image": "slides/029.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 30,
+      "image": "slides/030.jpg",
+      "cue": "Song title. Advance by hand. The music has not started.",
+      "detail": "Title, bar 1, beat 1",
+      "songId": "emmanuel"
+    },
+    {
+      "number": 31,
+      "image": "slides/031.jpg",
+      "cue": "First words. Advance by hand. The next click starts the music.",
+      "detail": "Verse 1, bar 3, beat 4",
+      "songId": "emmanuel"
+    },
+    {
+      "number": 32,
+      "image": "slides/032.jpg",
+      "cue": "This click starts the music. Keep advancing the words by hand.",
+      "detail": "Refrain, bar 18, beat 1",
+      "songId": "emmanuel"
+    },
+    {
+      "number": 33,
+      "image": "slides/033.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 2, bar 24, beat 1",
+      "songId": "emmanuel"
+    },
+    {
+      "number": 34,
+      "image": "slides/034.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Refrain, bar 38, beat 2",
+      "songId": "emmanuel"
+    },
+    {
+      "number": 35,
+      "image": "slides/035.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 44, beat 1",
+      "songId": "emmanuel"
+    },
+    {
+      "number": 36,
+      "image": "slides/036.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Refrain, bar 58, beat 2",
+      "songId": "emmanuel"
+    },
+    {
+      "number": 37,
+      "image": "slides/037.jpg",
+      "cue": "This blank slide finishes the music. Then advance by hand to the next part.",
+      "detail": "",
+      "songId": "emmanuel"
+    },
+    {
+      "number": 38,
+      "image": "slides/038.jpg",
+      "cue": "Song title. Advance by hand. The music has not started.",
+      "detail": "Title, bar 1, beat 1",
+      "songId": "majesty"
+    },
+    {
+      "number": 39,
+      "image": "slides/039.jpg",
+      "cue": "First words. Advance by hand. The next click starts the music.",
+      "detail": "Verse, bar 8, beat 1",
+      "songId": "majesty"
+    },
+    {
+      "number": 40,
+      "image": "slides/040.jpg",
+      "cue": "This click starts the music. Keep advancing the words by hand.",
+      "detail": "Verse, bar 16, beat 1",
+      "songId": "majesty"
+    },
+    {
+      "number": 41,
+      "image": "slides/041.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Chorus, bar 24, beat 1",
+      "songId": "majesty"
+    },
+    {
+      "number": 42,
+      "image": "slides/042.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Ending, bar 32, beat 1",
+      "songId": "majesty"
+    },
+    {
+      "number": 43,
+      "image": "slides/043.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse, bar 40, beat 1",
+      "songId": "majesty"
+    },
+    {
+      "number": 44,
+      "image": "slides/044.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse, bar 48, beat 1",
+      "songId": "majesty"
+    },
+    {
+      "number": 45,
+      "image": "slides/045.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Chorus, bar 56, beat 1",
+      "songId": "majesty"
+    },
+    {
+      "number": 46,
+      "image": "slides/046.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Ending, bar 64, beat 1",
+      "songId": "majesty"
+    },
+    {
+      "number": 47,
+      "image": "slides/047.jpg",
+      "cue": "This blank slide finishes the music. Then advance by hand to the next part.",
+      "detail": "",
+      "songId": "majesty"
+    },
+    {
+      "number": 48,
+      "image": "slides/048.jpg",
+      "cue": "Song title. Advance by hand. The music has not started.",
+      "detail": "",
+      "songId": "shepherds"
+    },
+    {
+      "number": 49,
+      "image": "slides/049.jpg",
+      "cue": "First words. Advance by hand. The next click starts the music.",
+      "detail": "Verse 1, bar 1, beat 1",
+      "songId": "shepherds"
+    },
+    {
+      "number": 50,
+      "image": "slides/050.jpg",
+      "cue": "This click starts the music. Keep advancing the words by hand.",
+      "detail": "Verse 2, bar 13, beat 1",
+      "songId": "shepherds"
+    },
+    {
+      "number": 51,
+      "image": "slides/051.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 25, beat 1",
+      "songId": "shepherds"
+    },
+    {
+      "number": 52,
+      "image": "slides/052.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 4, bar 37, beat 1",
+      "songId": "shepherds"
+    },
+    {
+      "number": 53,
+      "image": "slides/053.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 5, bar 49, beat 1",
+      "songId": "shepherds"
+    },
+    {
+      "number": 54,
+      "image": "slides/054.jpg",
+      "cue": "This blank slide finishes the music. Then advance by hand to the next part.",
+      "detail": "",
+      "songId": "shepherds"
+    },
+    {
+      "number": 55,
+      "image": "slides/055.jpg",
+      "cue": "Song title. Advance by hand. The music has not started.",
+      "detail": "Title, bar 1, beat 1",
+      "songId": "holy-night"
+    },
+    {
+      "number": 56,
+      "image": "slides/056.jpg",
+      "cue": "First words. Advance by hand. The next click starts the music.",
+      "detail": "Verse 1, bar 6, beat 3",
+      "songId": "holy-night"
+    },
+    {
+      "number": 57,
+      "image": "slides/057.jpg",
+      "cue": "This click starts the music. Keep advancing the words by hand.",
+      "detail": "Verse 1, bar 11, beat 3",
+      "songId": "holy-night"
+    },
+    {
+      "number": 58,
+      "image": "slides/058.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 1, bar 15, beat 4",
+      "songId": "holy-night"
+    },
+    {
+      "number": 59,
+      "image": "slides/059.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 1, bar 20, beat 1",
+      "songId": "holy-night"
+    },
+    {
+      "number": 60,
+      "image": "slides/060.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 1, bar 27, beat 4",
+      "songId": "holy-night"
+    },
+    {
+      "number": 61,
+      "image": "slides/061.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 2, bar 35, beat 3",
+      "songId": "holy-night"
+    },
+    {
+      "number": 62,
+      "image": "slides/062.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 2, bar 40, beat 3",
+      "songId": "holy-night"
+    },
+    {
+      "number": 63,
+      "image": "slides/063.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 2, bar 44, beat 4",
+      "songId": "holy-night"
+    },
+    {
+      "number": 64,
+      "image": "slides/064.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 2, bar 49, beat 1",
+      "songId": "holy-night"
+    },
+    {
+      "number": 65,
+      "image": "slides/065.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 2, bar 56, beat 4",
+      "songId": "holy-night"
+    },
+    {
+      "number": 66,
+      "image": "slides/066.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 64, beat 3",
+      "songId": "holy-night"
+    },
+    {
+      "number": 67,
+      "image": "slides/067.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 69, beat 3",
+      "songId": "holy-night"
+    },
+    {
+      "number": 68,
+      "image": "slides/068.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 73, beat 4",
+      "songId": "holy-night"
+    },
+    {
+      "number": 69,
+      "image": "slides/069.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 78, beat 1",
+      "songId": "holy-night"
+    },
+    {
+      "number": 70,
+      "image": "slides/070.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 85, beat 4",
+      "songId": "holy-night"
+    },
+    {
+      "number": 71,
+      "image": "slides/071.jpg",
+      "cue": "This blank slide finishes the music. Then advance by hand to the next part.",
+      "detail": "",
+      "songId": "holy-night"
+    },
+    {
+      "number": 72,
+      "image": "slides/072.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 73,
+      "image": "slides/073.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 74,
+      "image": "slides/074.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 75,
+      "image": "slides/075.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 76,
+      "image": "slides/076.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 77,
+      "image": "slides/077.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    },
+    {
+      "number": 78,
+      "image": "slides/078.jpg",
+      "cue": "Song title. Advance by hand. The music has not started.",
+      "detail": "Title, bar 1, beat 1",
+      "songId": "trust"
+    },
+    {
+      "number": 79,
+      "image": "slides/079.jpg",
+      "cue": "First words. Advance by hand. The next click starts the music.",
+      "detail": "Verse 1, bar 3, beat 1",
+      "songId": "trust"
+    },
+    {
+      "number": 80,
+      "image": "slides/080.jpg",
+      "cue": "This click starts the music. Keep advancing the words by hand.",
+      "detail": "Verse 1, bar 11, beat 1",
+      "songId": "trust"
+    },
+    {
+      "number": 81,
+      "image": "slides/081.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Chorus, bar 19, beat 1",
+      "songId": "trust"
+    },
+    {
+      "number": 82,
+      "image": "slides/082.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 2, bar 27, beat 1",
+      "songId": "trust"
+    },
+    {
+      "number": 83,
+      "image": "slides/083.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 2, bar 35, beat 1",
+      "songId": "trust"
+    },
+    {
+      "number": 84,
+      "image": "slides/084.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Chorus, bar 43, beat 1",
+      "songId": "trust"
+    },
+    {
+      "number": 85,
+      "image": "slides/085.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 51, beat 1",
+      "songId": "trust"
+    },
+    {
+      "number": 86,
+      "image": "slides/086.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Verse 3, bar 59, beat 1",
+      "songId": "trust"
+    },
+    {
+      "number": 87,
+      "image": "slides/087.jpg",
+      "cue": "The music is playing. Advance the words by hand.",
+      "detail": "Chorus, bar 67, beat 1",
+      "songId": "trust"
+    },
+    {
+      "number": 88,
+      "image": "slides/088.jpg",
+      "cue": "This blank slide finishes the music. Then advance by hand to the next part.",
+      "detail": "",
+      "songId": "trust"
+    },
+    {
+      "number": 89,
+      "image": "slides/089.jpg",
+      "cue": "Advance this slide by hand.",
+      "detail": "",
+      "songId": null
+    }
+  ],
+  "songs": [
+    {
+      "id": "joyful",
+      "title": "Joyful, Joyful We Adore Thee",
+      "file": "songs/01-joyful.mid",
+      "slideStart": 3,
+      "slideEnd": 11,
+      "tempoPercent": 112,
+      "volume": 0.96,
+      "instrument": 52,
+      "instrumentName": "Choir Aahs"
+    },
+    {
+      "id": "emmanuel",
+      "title": "O Come, O Come, Emmanuel",
+      "file": "songs/02-emmanuel.mid",
+      "slideStart": 30,
+      "slideEnd": 36,
+      "tempoPercent": 100,
+      "volume": 0.85,
+      "instrument": null,
+      "instrumentName": "As written"
+    },
+    {
+      "id": "majesty",
+      "title": "Majesty",
+      "file": "songs/03-majesty.mid",
+      "slideStart": 38,
+      "slideEnd": 46,
+      "tempoPercent": 100,
+      "volume": 0.85,
+      "instrument": null,
+      "instrumentName": "As written"
+    },
+    {
+      "id": "shepherds",
+      "title": "While Shepherds Watched Their Flocks",
+      "file": "songs/04-shepherds.mid",
+      "slideStart": 48,
+      "slideEnd": 53,
+      "tempoPercent": 100,
+      "volume": 0.85,
+      "instrument": null,
+      "instrumentName": "As written"
+    },
+    {
+      "id": "holy-night",
+      "title": "O Holy Night",
+      "file": "songs/05-holy-night.mid",
+      "slideStart": 55,
+      "slideEnd": 70,
+      "tempoPercent": 100,
+      "volume": 0.85,
+      "instrument": null,
+      "instrumentName": "As written"
+    },
+    {
+      "id": "trust",
+      "title": "Trust and Obey",
+      "file": "songs/06-trust.mid",
+      "slideStart": 78,
+      "slideEnd": 87,
+      "tempoPercent": 100,
+      "volume": 0.85,
+      "instrument": null,
+      "instrumentName": "As written"
+    }
+  ]
+}
