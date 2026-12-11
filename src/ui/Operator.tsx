@@ -3,6 +3,7 @@ import { player } from "../audio/live.ts";
 import { renderSongAudio } from "../audio/render.ts";
 import { applySettings, parseMidi, writeMidi } from "../engine/midi.ts";
 import { defaultSettings, instrumentAtTick, type SongSettings } from "../engine/settings.ts";
+import { loadGithubToken, publishDeckToGithub, rememberGithubToken } from "../export/publishDeck.ts";
 import { buildServicePptx, playThroughLine } from "../export/pptx.ts";
 import { GM_NAMES } from "../soundfont/gm.ts";
 import { addRecordings, addSoundFont, allBanks, asset, instrumentChoices, type InstrumentChoice } from "../soundfont/library.ts";
@@ -77,6 +78,7 @@ function Operator() {
   const [black, setBlack] = useState(false);
   const [added, setAdded] = useState<InstrumentChoice[]>([]);
   const [error, setError] = useState("");
+  const [tokenPrompt, setTokenPrompt] = useState("");
   const midiCache = useMemo(() => new Map<string, Uint8Array>(), []);
 
   useEffect(() => {
@@ -220,11 +222,14 @@ function Operator() {
       const notes = new Map<number, string>();
       for (const item of service.slides) notes.set(item.number, noteFor(service, item, settings, choices));
       const bytes = await buildServicePptx(service, notes, audio, pictures);
+      let devicePath = "";
       if (window.keno) {
         const saved = await window.keno.saveFile(service.pptxName, bytes);
-        if (!saved) setStatus("The PowerPoint was not saved.");
-        else if (saved.commit) setStatus(`Saved the service PowerPoint to ${saved.path}. Committed ${saved.commit.slice(0, 7)} as the next version of the deck.`);
-        else setStatus(`Saved the service PowerPoint to ${saved.path}. ${saved.error ?? "The deck was not committed."}`);
+        if (!saved) {
+          setStatus("The PowerPoint was not saved.");
+          return;
+        }
+        devicePath = saved.path;
       } else {
         const url = URL.createObjectURL(new Blob([bytes], { type: "application/vnd.openxmlformats-officedocument.presentationml.presentation" }));
         const link = document.createElement("a");
@@ -232,7 +237,27 @@ function Operator() {
         link.download = service.pptxName;
         link.click();
         URL.revokeObjectURL(url);
-        setStatus("The service PowerPoint is downloading.");
+        devicePath = service.pptxName;
+      }
+      setStatus("Sending the deck to the repository.");
+      try {
+        const token = tokenPrompt.trim() || (await loadGithubToken());
+        if (!token) throw new Error("A GitHub token is needed before the deck can be committed.");
+        if (tokenPrompt.trim()) rememberGithubToken(tokenPrompt);
+        const published = await publishDeckToGithub({ bytes, originalName: service.pptxName, token });
+        setError("");
+        setStatus(`Saved ${devicePath}. Committed the next deck version: ${published.url}`);
+      } catch (caught) {
+        const message = caught instanceof Error ? caught.message : "The deck was not committed.";
+        if (window.keno?.commitLocal) {
+          const local = await window.keno.commitLocal(service.pptxName, bytes);
+          if (local?.commit) {
+            setStatus(`Saved ${devicePath}. Committed ${local.commit.slice(0, 7)} in the local repository.`);
+            return;
+          }
+        }
+        setError(message);
+        setStatus(`Saved ${devicePath} on this device. It was not committed to the repository.`);
       }
     } catch (caught) {
       setError(caught instanceof Error ? caught.message : "The PowerPoint could not be made.");
@@ -335,6 +360,11 @@ function Operator() {
           ) : <p className="detail">Move to a song title to set its pitch, tempo, volume, and instrument.</p>}
           <p className="status">{status}</p>
           {error ? <p className="error">{error}</p> : null}
+          {error ? (
+            <label className="add">GitHub token
+              <input type="password" value={tokenPrompt} placeholder="Paste a token, then save the deck again" onChange={(event) => setTokenPrompt(event.target.value)} />
+            </label>
+          ) : null}
         </section>
       </main>
     </div>

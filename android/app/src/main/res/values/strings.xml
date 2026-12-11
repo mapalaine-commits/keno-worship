@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Keno Worship</string>
+    <string name="title_activity_main">Keno Worship</string>
+    <string name="package_name">church.keno.worship</string>
+    <string name="custom_url_scheme">church.keno.worship</string>
+</resources>

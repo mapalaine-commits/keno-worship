@@ -3,3 +3,10 @@ dist/
 release/
 *.log
 .DS_Store
+public/github-token.txt
+cmdtools.zip
+android/app/build/
+android/build/
+android/.gradle/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json

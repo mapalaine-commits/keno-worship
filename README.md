@@ -30,7 +30,7 @@ Advance the welcome and announcement slides by hand. On a song:
 
 Each song is recorded as a 128 kbps stereo MP3 from its MIDI file, using the pitch, tempo, volume, and instrument set in the app. Quiet time before the first note is trimmed so the sound starts immediately. Changing the instrument while a song is playing records that change at that moment, and the MP3 follows it.
 
-Saving that PowerPoint from the app also copies it into `decks/` in this repository and commits it. The December 13 service already committed here stays the first version. Each later save is another commit.
+Saving that PowerPoint keeps a copy on the device and commits another copy to this repository under `decks/`. The December 13 service already committed here stays the first version. Each later save is another commit on `main`. The phone and Windows app send the file to GitHub directly, so Git does not have to be installed.
 
 ## Instruments included
 

@@ -95,16 +95,19 @@ ipcMain.handle("save-file", async (_event, payload) => {
     filters: [{ name: "PowerPoint", extensions: ["pptx"] }],
   });
   if (chosen.canceled || !chosen.filePath) return null;
-  const bytes = Buffer.from(payload.data);
-  fs.writeFileSync(chosen.filePath, bytes);
+  fs.writeFileSync(chosen.filePath, Buffer.from(payload.data));
+  return { path: chosen.filePath };
+});
+
+ipcMain.handle("commit-local", async (_event, payload) => {
   try {
     const committed = await commitServiceDeck({
-      bytes,
-      originalName: payload.name || path.basename(chosen.filePath),
+      bytes: Buffer.from(payload.data),
+      originalName: payload.name,
       starts: [process.env.KENO_REPO, process.cwd(), path.dirname(process.execPath), app.getAppPath()],
     });
-    return { path: chosen.filePath, commit: committed.commit, relative: committed.relative };
-  } catch (error) {
-    return { path: chosen.filePath, commit: null, error: error instanceof Error ? error.message : "The deck was not committed." };
+    return { commit: committed.commit, relative: committed.relative };
+  } catch {
+    return null;
   }
 });
