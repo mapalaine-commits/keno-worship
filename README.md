@@ -30,6 +30,8 @@ Advance the welcome and announcement slides by hand. On a song:
 
 Each song is recorded as a 128 kbps stereo MP3 from its MIDI file, using the pitch, tempo, volume, and instrument set in the app. Quiet time before the first note is trimmed so the sound starts immediately. Changing the instrument while a song is playing records that change at that moment, and the MP3 follows it.
 
+Saving that PowerPoint from the app also copies it into `decks/` in this repository and commits it. The December 13 service already committed here stays the first version. Each later save is another commit.
+
 ## Instruments included
 
 - `FluidR3_GM.sf2`, the large General MIDI soundfont (about 142 MB). Frank Wen, MIT license.

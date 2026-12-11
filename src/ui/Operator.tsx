@@ -222,7 +222,9 @@ function Operator() {
       const bytes = await buildServicePptx(service, notes, audio, pictures);
       if (window.keno) {
         const saved = await window.keno.saveFile(service.pptxName, bytes);
-        setStatus(saved ? `Saved the service PowerPoint to ${saved}.` : "The PowerPoint was not saved.");
+        if (!saved) setStatus("The PowerPoint was not saved.");
+        else if (saved.commit) setStatus(`Saved the service PowerPoint to ${saved.path}. Committed ${saved.commit.slice(0, 7)} as the next version of the deck.`);
+        else setStatus(`Saved the service PowerPoint to ${saved.path}. ${saved.error ?? "The deck was not committed."}`);
       } else {
         const url = URL.createObjectURL(new Blob([bytes], { type: "application/vnd.openxmlformats-officedocument.presentationml.presentation" }));
         const link = document.createElement("a");

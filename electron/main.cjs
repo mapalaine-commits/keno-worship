@@ -2,6 +2,7 @@ const { app, BrowserWindow, dialog, ipcMain } = require("electron");
 const fs = require("fs");
 const http = require("http");
 const path = require("path");
+const { commitServiceDeck } = require("./commitDeck.cjs");
 
 const dist = path.join(__dirname, "..", "dist");
 const types = {
@@ -94,6 +95,16 @@ ipcMain.handle("save-file", async (_event, payload) => {
     filters: [{ name: "PowerPoint", extensions: ["pptx"] }],
   });
   if (chosen.canceled || !chosen.filePath) return null;
-  fs.writeFileSync(chosen.filePath, Buffer.from(payload.data));
-  return chosen.filePath;
+  const bytes = Buffer.from(payload.data);
+  fs.writeFileSync(chosen.filePath, bytes);
+  try {
+    const committed = await commitServiceDeck({
+      bytes,
+      originalName: payload.name || path.basename(chosen.filePath),
+      starts: [process.env.KENO_REPO, process.cwd(), path.dirname(process.execPath), app.getAppPath()],
+    });
+    return { path: chosen.filePath, commit: committed.commit, relative: committed.relative };
+  } catch (error) {
+    return { path: chosen.filePath, commit: null, error: error instanceof Error ? error.message : "The deck was not committed." };
+  }
 });
