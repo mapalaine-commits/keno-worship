@@ -13,7 +13,10 @@ function audioShape(shapeId: string): string {
 }
 
 export function musicSlideCount(song: ServiceSong): number {
-  return Math.max(1, song.slideEnd - song.slideStart + 1);
+  // Audio starts on the first lyric slide. PowerPoint ends the clip when the
+  // numbered slide in this count begins, so the count reaches the slide after
+  // the blank. The blank still has music, and the next click finishes it.
+  return Math.max(1, song.slideEnd - song.slideStart + 2);
 }
 
 export function playThroughLine(service: ServiceFile, slideNumber: number): string {

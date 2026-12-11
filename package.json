@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "node --experimental-strip-types --test src/engine/midi.test.ts src/engine/silence.test.ts src/export/publishDeck.test.ts electron/commitDeck.test.cjs",
+    "test": "node --experimental-strip-types --test src/engine/midi.test.ts src/engine/silence.test.ts src/export/publishDeck.test.ts src/export/pptx.test.ts electron/commitDeck.test.cjs",
     "dist:win": "npm run build && electron-builder --win zip --x64"
   },
   "build": {
